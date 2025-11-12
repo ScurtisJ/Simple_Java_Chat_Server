@@ -39,4 +39,10 @@ public class Server {
 
     public static void main(String[] args) throws Exception {
         ServerSocket serverSocket = new ServerSocket(1234); // Creates a server socket on port 1234, reserves the port for the server
-        Serv
+        Server server = new Server(serverSocket); // Initialize the server object at the given port of 1234 and creates a socket on that port
+        server.startServer(); // Start the server
+    }
+    
+
+}
+

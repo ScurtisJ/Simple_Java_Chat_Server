@@ -85,4 +85,6 @@ public class Client {
         Client client = new Client(socket, username);
         client.listenForMessage(); // Start listening for message s from the server
         client.sendMessage(); // Start sending messages to the server
-  
+    }
+    
+}
